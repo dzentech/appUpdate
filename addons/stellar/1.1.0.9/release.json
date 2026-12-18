@@ -1,0 +1,277 @@
+{
+  "platform": "windows-x64",
+  "product": "stellar-video-maker",
+  "release": {
+    "beta": false,
+    "changes": {
+      "en-US": "Transfer projects with media, repeat the timeline with transitions on export and retry controller uploads after a failure.",
+      "ru-RU": "Перенос проектов с медиафайлами, повтор таймлайна с переходами при экспорте и повторная отправка на контроллер после сбоя."
+    },
+    "files": [
+      {
+        "path": "Stellar Video Maker.exe",
+        "sha256": "230719209283030f23c897f47172d776ebfed92733029310f3085e586f910be6",
+        "size": 34257248
+      },
+      {
+        "path": "avcodec-62.dll",
+        "sha256": "f82ebe67ade6b8b5080c0d9806847311fb939b719d2669c02edfc828de873328",
+        "size": 121854464
+      },
+      {
+        "path": "avdevice-62.dll",
+        "sha256": "add3b9c02980b56333f3c9e3e4f6058a33f50a72f25e7ef4602adc70eaaccd2b",
+        "size": 4950016
+      },
+      {
+        "path": "avfilter-11.dll",
+        "sha256": "c7878806568547cf3074573fec7a12a4eb8ee164f00c83f50d64da527648362e",
+        "size": 37935616
+      },
+      {
+        "path": "avformat-62.dll",
+        "sha256": "5e3ba04d3172be5e5aaef2c758fc549de6dabf0b208c4926b11629d0188cf28a",
+        "size": 20194304
+      },
+      {
+        "path": "avutil-60.dll",
+        "sha256": "914941b36f955ac5ded3708a94ec8ec6be278db8134c05d5bea458fefc129b30",
+        "size": 3026944
+      },
+      {
+        "path": "concrt140.dll",
+        "sha256": "2405355f0a58067b258f8df33c327e3a3d716eaac5a3a5aebb757842d85bd376",
+        "size": 324208
+      },
+      {
+        "path": "msvcp140.dll",
+        "sha256": "0f885b509a685d2bbfa652fed26b5fb31d88fbdab0a978c641d1c7b8aa460aa9",
+        "size": 557728
+      },
+      {
+        "path": "msvcp140_1.dll",
+        "sha256": "bfad5aef4c63a669e3c140655cdfdf395b6c979b400a447bd5dcb65ed8826c3d",
+        "size": 35952
+      },
+      {
+        "path": "msvcp140_2.dll",
+        "sha256": "3ea06f0ee098b4823cb79599df3780e7f23cce52c19aac31d2a0d47efe33a5e9",
+        "size": 280200
+      },
+      {
+        "path": "msvcp140_atomic_wait.dll",
+        "sha256": "640b2aefced484d0368eea5bdd06addd0658a3a70a49256e560d6923b404a479",
+        "size": 50304
+      },
+      {
+        "path": "msvcp140_codecvt_ids.dll",
+        "sha256": "f2069a52880ec885ee7f0511186100eb7fada0411a2b4948fafea7735b878a18",
+        "size": 31872
+      },
+      {
+        "path": "resources/Demo/01 - Импортированные медиа.stellar",
+        "sha256": "078cf8dcd8e2abee676bd340ee4b059483d0169390769ce25622c2e0e619eee2",
+        "size": 1645
+      },
+      {
+        "path": "resources/Demo/02 - Фон на развёртке.stellar",
+        "sha256": "d910441c3e701b20c57623dba2b6405e805be8ea3ce8737df9a796753a153477",
+        "size": 3415
+      },
+      {
+        "path": "resources/Demo/03 - Вечер в кадре.stellar",
+        "sha256": "aa5dd1def8cbc7d5201b357888a4abd9ea14c31f6f6e8b3c6ee2d9ca0cbe7a09",
+        "size": 12156
+      },
+      {
+        "path": "resources/Demo/Media/Логотип.png",
+        "sha256": "6c3a683e94b118b3a54f953e987eb3ad97c279767613e9f1a9b166d431bc46e6",
+        "size": 2521
+      },
+      {
+        "path": "resources/Demo/Media/Северное сияние.mp4",
+        "sha256": "18ed9c347e2048a7f7acfba0bc39cc6c74f99cd0dfca4b78afce02dadef026b3",
+        "size": 1021966
+      },
+      {
+        "path": "resources/Demo/Media/Фоновая картинка.png",
+        "sha256": "b8722fbf92ffcdf7f6bd60f7e2cea9ef8c6c90add9037a6140ace56b6c0f9e52",
+        "size": 75203
+      },
+      {
+        "path": "resources/fonts/OFL.txt",
+        "sha256": "071195d8806e226faeee60259c28ca67b458227af5195a73f5cfcab06e3003bc",
+        "size": 4384
+      },
+      {
+        "path": "resources/fonts/Onest-Bold.ttf",
+        "sha256": "f5faf5fe2cf20c23d2a6ad30207b1af56550f5fb938371a863b60bb417e95884",
+        "size": 98344
+      },
+      {
+        "path": "resources/fonts/Onest-Regular.ttf",
+        "sha256": "a33004581607b33331728dcd87b377222415cfda13807d43a648001ebf4baa5a",
+        "size": 98072
+      },
+      {
+        "path": "resources/fonts/Onest.ttf",
+        "sha256": "966c5c29b4755da84b6854d5c21dd4eaa2420225d0e9874de602de176d4a9f31",
+        "size": 193056
+      },
+      {
+        "path": "resources/hub-product.json",
+        "sha256": "966322799a73bba732c5e06856f617e01d328acb60f2220c7be9d061d562d066",
+        "size": 199
+      },
+      {
+        "path": "resources/licenses/FFmpeg-shared-LICENSE.txt",
+        "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+        "size": 35147
+      },
+      {
+        "path": "resources/licenses/FFmpeg-shared-provenance.json",
+        "sha256": "88ce7dcfcf596d7c0b4d204e24825c3575ae89cc678c1be85f799db1f4581ceb",
+        "size": 3533
+      },
+      {
+        "path": "resources/runtime/concrt140.dll",
+        "sha256": "2405355f0a58067b258f8df33c327e3a3d716eaac5a3a5aebb757842d85bd376",
+        "size": 324208
+      },
+      {
+        "path": "resources/runtime/interpolation-licenses/LICENSE-GLSLANG.txt",
+        "sha256": "7d4c1655be3a4d99e8a4859335e28c8950f2e7f72dcf3eed3379846120f5bf47",
+        "size": 55628
+      },
+      {
+        "path": "resources/runtime/interpolation-licenses/LICENSE-NCNN.txt",
+        "sha256": "7c974bac98848df46be1af5bdaa3c3c9c01f6082a90f55caeb7f60c6208aa255",
+        "size": 6427
+      },
+      {
+        "path": "resources/runtime/interpolation-licenses/LICENSE-RIFE.txt",
+        "sha256": "de18cbedb0c3b0d1eeb9ccac3988cdf69c21fa89039cd97dd8846cb68f661f81",
+        "size": 1093
+      },
+      {
+        "path": "resources/runtime/interpolation-licenses/dependencies.json",
+        "sha256": "31f6056211f2bbfbaa93fea21f685ce6e2e3ee92c152706ab55867eaea697167",
+        "size": 1390
+      },
+      {
+        "path": "resources/runtime/msvcp140.dll",
+        "sha256": "0f885b509a685d2bbfa652fed26b5fb31d88fbdab0a978c641d1c7b8aa460aa9",
+        "size": 557728
+      },
+      {
+        "path": "resources/runtime/msvcp140_1.dll",
+        "sha256": "bfad5aef4c63a669e3c140655cdfdf395b6c979b400a447bd5dcb65ed8826c3d",
+        "size": 35952
+      },
+      {
+        "path": "resources/runtime/msvcp140_2.dll",
+        "sha256": "3ea06f0ee098b4823cb79599df3780e7f23cce52c19aac31d2a0d47efe33a5e9",
+        "size": 280200
+      },
+      {
+        "path": "resources/runtime/msvcp140_atomic_wait.dll",
+        "sha256": "640b2aefced484d0368eea5bdd06addd0658a3a70a49256e560d6923b404a479",
+        "size": 50304
+      },
+      {
+        "path": "resources/runtime/msvcp140_codecvt_ids.dll",
+        "sha256": "f2069a52880ec885ee7f0511186100eb7fada0411a2b4948fafea7735b878a18",
+        "size": 31872
+      },
+      {
+        "path": "resources/runtime/rife-v4.6/flownet.bin",
+        "sha256": "f334ed2260149ce0188a6dcf049844e8b0cdd912e01cbcfb63553157d2508958",
+        "size": 10614320
+      },
+      {
+        "path": "resources/runtime/rife-v4.6/flownet.param",
+        "sha256": "28df14d57a225725ee5386f52eba422488450d37c9f40800ed4f62e8ba846692",
+        "size": 16749
+      },
+      {
+        "path": "resources/runtime/stellar-interpolation-worker.exe",
+        "sha256": "3975bcaca94ee15fc618954dfcafbac68bea3fa64e4f9dd80dec5d668c28c587",
+        "size": 6846304
+      },
+      {
+        "path": "resources/runtime/vccorlib140.dll",
+        "sha256": "19839407c3fdbc824e5bce189bf68ddf8097f12ec28b757797ffa0415c144ddd",
+        "size": 352384
+      },
+      {
+        "path": "resources/runtime/vcomp140.dll",
+        "sha256": "55aba23cdcd6484fbb06f4155b8ca75adfce7a881f10afd0c49457165e677164",
+        "size": 193152
+      },
+      {
+        "path": "resources/runtime/vcruntime140.dll",
+        "sha256": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066",
+        "size": 124544
+      },
+      {
+        "path": "resources/runtime/vcruntime140_1.dll",
+        "sha256": "1f2d41c4aa5db0bc33ebf7b66d72943a817d7ce6cbe880502a9403823633093f",
+        "size": 49792
+      },
+      {
+        "path": "resources/runtime/vcruntime140_threads.dll",
+        "sha256": "219915cf20822f34d5e7c1fdd4e21ae7f3396881096c51036225fb8f84b47afa",
+        "size": 38528
+      },
+      {
+        "path": "swresample-6.dll",
+        "sha256": "f7c5fa7d1bc411566d526a1d1fee1f9de8ec56d460cdd3afa272103b60c2a35a",
+        "size": 749568
+      },
+      {
+        "path": "swscale-9.dll",
+        "sha256": "8504887d5d9c1c537267c5c1841f49ad6b5ab71c8085ca54593f268c99574c56",
+        "size": 12972032
+      },
+      {
+        "path": "vccorlib140.dll",
+        "sha256": "19839407c3fdbc824e5bce189bf68ddf8097f12ec28b757797ffa0415c144ddd",
+        "size": 352384
+      },
+      {
+        "path": "vcomp140.dll",
+        "sha256": "55aba23cdcd6484fbb06f4155b8ca75adfce7a881f10afd0c49457165e677164",
+        "size": 193152
+      },
+      {
+        "path": "vcruntime140.dll",
+        "sha256": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066",
+        "size": 124544
+      },
+      {
+        "path": "vcruntime140_1.dll",
+        "sha256": "1f2d41c4aa5db0bc33ebf7b66d72943a817d7ce6cbe880502a9403823633093f",
+        "size": 49792
+      },
+      {
+        "path": "vcruntime140_threads.dll",
+        "sha256": "219915cf20822f34d5e7c1fdd4e21ae7f3396881096c51036225fb8f84b47afa",
+        "size": 38528
+      }
+    ],
+    "package": {
+      "sha256": "6f0a22f899dd4c3329aaf70a2bb8b8e8b08378c845f1b1a86f54241c392f1e3d",
+      "size": 108289982,
+      "urls": [
+        {
+          "url": "https://www.dropbox.com/scl/fi/kx5gscv6q6uy51ejhhn6l/Stellar-Video-Maker-1.1.0.9-HUB.zip?rlkey=g6y1oqbp6g3zka2m0ahhr365t&dl=1"
+        },
+        {
+          "url": "https://getfile.dokpub.com/yandex/get/https://yadi.sk/d/KfgNcZnM1dhQzQ"
+        }
+      ]
+    },
+    "version": "1.1.0.9"
+  },
+  "schema": 1
+}

@@ -1,0 +1,7 @@
+{
+  "platform": "windows-x64",
+  "product": "stellar-video-maker",
+  "releaseSha256": "3a9c54e8b6583e517043a0c7a2599b86cb23ce3c712c81ece4a358d71d929746",
+  "schema": 1,
+  "version": "1.1.0.9"
+}
