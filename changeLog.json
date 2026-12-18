@@ -1,33 +1,57 @@
 {
-  "version": "2.0.0.43",
+  "version": "2.0.0.44",
   "changes": {
     "en-US": [
-      "Fixed video preview orientation for files with rotation metadata, including GoPro footage. Portrait videos now appear in the correct orientation during preview and seeking; export behavior is unchanged."
+      "A setup wizard helps transfer your previous device settings. You can remove a device from the setup even when it is offline.",
+      "The GlamBot library shows the first pose of each scene. The editor supports smooth, precise and fast motion. Saving tracking scenes to the controller requires compatible firmware.",
+      "Reorder projects for each event and adjust the size of template cards in the booth. Guest links can be limited to a single gallery session.",
+      "Improved photo layer loading for filenames in Cyrillic, background removal in collages and email list export."
     ],
     "ru-RU": [
-      "Исправлена ориентация видеопревью для файлов с метаданными поворота, в том числе видео GoPro. Вертикальные ролики теперь правильно отображаются при просмотре и перемотке; поведение экспорта не изменено."
+      "Мастер настройки помогает перенести прежние настройки устройств. Устройство можно убрать из сетапа, даже если оно отключено.",
+      "В библиотеке GlamBot видно первую позу каждой сцены. В редакторе доступны режимы «Плавно», «Точно» и «Быстро». Для записи сцен со слежением на контроллер нужна совместимая прошивка.",
+      "Для каждого мероприятия можно задать порядок проектов, а в фотобудке настроить размер карточек шаблонов. Гостевую ссылку можно ограничить одной сессией галереи.",
+      "Доработали загрузку слоёв с кириллицей в именах файлов, удаление фона в коллажах и выгрузку базы электронных адресов."
     ],
     "de-DE": [
-      "Ausrichtung der Videovorschau für Dateien mit Rotationsmetadaten korrigiert, einschließlich GoPro-Aufnahmen. Hochformatvideos werden bei der Vorschau und beim Suchen korrekt ausgerichtet; das Exportverhalten bleibt unverändert."
+      "Ein Assistent hilft beim Übertragen der bisherigen Geräteeinstellungen. Auch getrennte Geräte lassen sich aus dem Setup entfernen.",
+      "Die GlamBot-Bibliothek zeigt die erste Pose jeder Szene. Der Editor bietet sanfte, präzise und schnelle Bewegungen. Zum Speichern von Tracking-Szenen auf dem Controller ist eine kompatible Firmware erforderlich.",
+      "Die Projektreihenfolge lässt sich pro Veranstaltung festlegen, die Größe der Vorlagenkarten in der Fotobox anpassen. Gastlinks können auf eine einzelne Galeriesitzung beschränkt werden.",
+      "Verbesserungen beim Laden von Ebenen mit kyrillischen Dateinamen, beim Entfernen von Hintergründen in Collagen und beim Export von E-Mail-Adressen."
     ],
     "es-ES": [
-      "Corregida la orientación de la vista previa de archivos con metadatos de rotación, incluidos vídeos GoPro. Los vídeos verticales ahora se muestran correctamente al reproducir y desplazarse por el vídeo; la exportación no cambia."
+      "Un asistente ayuda a transferir los ajustes anteriores de los dispositivos. Puedes quitar un dispositivo de la configuración incluso si está desconectado.",
+      "La biblioteca de GlamBot muestra la primera pose de cada escena. El editor permite movimientos suaves, precisos o rápidos. Para guardar escenas con seguimiento en el controlador se necesita un firmware compatible.",
+      "Ordena los proyectos de cada evento y ajusta el tamaño de las tarjetas de plantillas en la cabina. Puedes limitar los enlaces de invitados a una sola sesión de la galería.",
+      "Mejoras al cargar capas con nombres de archivo en cirílico, eliminar fondos en collages y exportar listas de correo."
     ],
     "fr-FR": [
-      "Correction de l’orientation de l’aperçu des fichiers contenant des métadonnées de rotation, y compris les vidéos GoPro. Les vidéos verticales s’affichent correctement pendant la lecture et la navigation ; l’exportation reste inchangée."
+      "Un assistant facilite le transfert des anciens réglages des appareils. Vous pouvez retirer un appareil de la configuration même hors ligne.",
+      "La bibliothèque GlamBot affiche la première pose de chaque scène. L’éditeur propose des mouvements fluides, précis ou rapides. L’enregistrement de scènes avec suivi sur le contrôleur nécessite un micrologiciel compatible.",
+      "Réorganisez les projets par événement et ajustez la taille des vignettes de modèles dans la cabine. Les liens invités peuvent être limités à une seule session de la galerie.",
+      "Amélioration du chargement des calques dont le nom de fichier est en cyrillique, de la suppression des arrière-plans dans les collages et de l’export des adresses e-mail."
     ],
     "it-IT": [
-      "Corretta l’orientazione dell’anteprima dei file con metadati di rotazione, inclusi i video GoPro. I video verticali ora appaiono correttamente durante la riproduzione e lo spostamento nel video; l’esportazione rimane invariata."
+      "Una procedura guidata aiuta a trasferire le impostazioni precedenti dei dispositivi. Puoi rimuovere un dispositivo dalla configurazione anche se è offline.",
+      "La libreria di GlamBot mostra la prima posa di ogni scena. L’editor offre movimenti fluidi, precisi o rapidi. Per salvare scene con tracciamento sul controller è necessario un firmware compatibile.",
+      "Riordina i progetti per ogni evento e regola le dimensioni delle schede dei modelli nella cabina. Puoi limitare i link degli ospiti a una sola sessione della galleria.",
+      "Migliorati il caricamento dei livelli con nomi di file in cirillico, la rimozione dello sfondo nei collage e l’esportazione degli indirizzi e-mail."
     ],
     "pt-BR": [
-      "Corrigida a orientação da prévia de arquivos com metadados de rotação, incluindo vídeos GoPro. Vídeos verticais agora aparecem corretamente durante a reprodução e a navegação; a exportação permanece inalterada."
+      "Um assistente ajuda a transferir as configurações anteriores dos dispositivos. Você pode remover um dispositivo da configuração mesmo quando ele está desconectado.",
+      "A biblioteca do GlamBot mostra a primeira pose de cada cena. O editor oferece movimentos suaves, precisos ou rápidos. Salvar cenas com rastreamento no controlador requer firmware compatível.",
+      "Reordene projetos por evento e ajuste o tamanho dos cartões de modelos na cabine. Os links de convidados podem ser limitados a uma única sessão da galeria.",
+      "Melhorias no carregamento de camadas com nomes de arquivo em cirílico, na remoção de fundo em colagens e na exportação de listas de e-mail."
     ],
     "pt-PT": [
-      "Corrigida a orientação da pré-visualização de ficheiros com metadados de rotação, incluindo vídeos GoPro. Os vídeos verticais são agora apresentados corretamente durante a reprodução e a navegação; a exportação mantém-se inalterada."
+      "Um assistente ajuda a transferir as definições anteriores dos dispositivos. Pode remover um dispositivo da configuração mesmo quando está desligado.",
+      "A biblioteca do GlamBot mostra a primeira pose de cada cena. O editor permite movimentos suaves, precisos ou rápidos. Guardar cenas com seguimento no controlador requer firmware compatível.",
+      "Reordene projetos por evento e ajuste o tamanho dos cartões de modelos na cabine. Pode limitar as ligações dos convidados a uma única sessão da galeria.",
+      "Melhorias no carregamento de camadas com nomes de ficheiro em cirílico, na remoção de fundos em colagens e na exportação de listas de e-mail."
     ]
   },
   "schema": 1,
   "app": "MixUp",
-  "releasedAt": "2026-10-29T16:50:04+00:00",
+  "releasedAt": "2026-12-18T21:04:53+00:00",
   "defaultLocale": "en-US"
 }
