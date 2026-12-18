@@ -3,20 +3,20 @@
   "kind": "installer-download",
   "product": "stellar-video-maker",
   "name": "Stellar Video Maker",
-  "version": "0.1.0",
-  "build": "1",
+  "version": "0.1.1",
+  "build": "2",
   "platform": "macOS · Apple Silicon",
   "platform_id": "macos-arm64",
   "arch": "arm64",
-  "minimum_macos": "14.0",
+  "minimum_macos": "26.0",
   "channel": "stable",
-  "release_date": "2026-11-07",
-  "filename": "Stellar Video Maker 0.1.0 arm64.dmg",
-  "bytes": 45656619,
-  "sha256": "9c0fdca8dca750dcf2b822755e2ac45fe1d9316f7f9b350bdd721e33e8e76d52",
-  "dropbox": "https://www.dropbox.com/scl/fi/ker0vwmr62vshpksniz9t/Stellar-Video-Maker-0.1.0-arm64.dmg?rlkey=re86j4je71ehtdkaa8m4s28vy&dl=1",
-  "yandex": "https://yadi.sk/d/U7Tr5APBPGXMPA",
-  "checksum_url": "https://www.dropbox.com/scl/fi/s0qd9n72qhs0pcwj9zlys/Stellar-Video-Maker-0.1.0-arm64.dmg.sha256?rlkey=dmwyqaclouevistuurdnswoju&dl=1",
+  "release_date": "2026-12-18",
+  "filename": "Stellar Video Maker 0.1.1 arm64.dmg",
+  "bytes": 45603798,
+  "sha256": "3e90b011bea2ea3443007b5af21a0f7c0a2259f83ea6c3aa6e5e81d75748e0b9",
+  "dropbox": "https://www.dropbox.com/scl/fi/gmqx34vpj2fduzaq6aeqw/Stellar-Video-Maker-0.1.1-arm64.dmg?rlkey=nds5xk8vpjc2ai6qem3g6mnhh&dl=1",
+  "yandex": "https://yadi.sk/d/EPqoJXIdY-3oRg",
+  "checksum_url": "https://www.dropbox.com/scl/fi/lcbd57slg9c2x6q5mjzn7/Stellar-Video-Maker-0.1.1-arm64.dmg.sha256?rlkey=dbulepsoqxkj4z72688pkkzsi&dl=1",
   "source": "https://raw.githubusercontent.com/dzentech/appUpdate/main/addons/stellar-video-maker-macos.json",
   "signing": {
     "identity": "Developer ID Application: Sergey Ryabichenko (UHVF3379UM)",
@@ -25,13 +25,13 @@
   },
   "notarization": {
     "status": "Accepted",
-    "request_id": "33b55026-2ec9-42a7-908e-fcb57588ea94",
+    "request_id": "97a44200-2507-43fa-b291-e6d9bed82c68",
     "stapled_app": true,
     "stapled_dmg": true,
     "gatekeeper": "accepted / Notarized Developer ID"
   },
   "source_provenance": {
-    "git_base": "fa940d32e3bd484dcb1502f87e9d6904e08a427e",
-    "working_tree": "Includes existing uncommitted Apple changes; not a clean release tag"
+    "git_base": "a936595e6dda85524e96f6c56394a98de5d70065",
+    "working_tree": "Clean checkout of dzentech/DzentechControl"
   }
 }
