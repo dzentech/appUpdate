@@ -7,48 +7,56 @@
       "version": "2.0.0.47",
       "changes": {
         "en-US": [
+          "Important! If you use MixUp 2.0.0.43 or earlier, download the installer (Setup.exe) and perform a full installation.",
           "Reorder selected AI templates in a collapsible strip. Selected templates stay visible in the catalog.",
           "Fixed a second tap immediately closing the event mode menu on touchscreens.",
           "Photo collages now wait for all AI background removal layers before rendering.",
           "Dzen Tech HUB shows installation progress, can restart MixUp after updating and checks whether interrupted updates can be restored."
         ],
         "ru-RU": [
+          "Важно! Если у вас MixUp 2.0.0.43 или более ранняя версия, скачайте установщик (Setup.exe) и выполните полную установку.",
           "Выбранные ИИ-шаблоны можно расставить на сворачиваемой панели. Они остаются видны и в общем каталоге.",
           "Исправили мгновенное закрытие меню выбора режима мероприятия при повторном касании экрана.",
           "При сборке коллажа с ИИ-хромакеем программа дожидается загрузки всех слоёв.",
           "Dzen Tech HUB показывает ход установки, может перезапустить MixUp после обновления и проверяет возможность восстановления после прерванной установки."
         ],
         "de-DE": [
+          "Wichtig! Wenn Sie MixUp 2.0.0.43 oder eine ältere Version verwenden, laden Sie das Installationsprogramm (Setup.exe) herunter und führen Sie eine vollständige Installation durch.",
           "Ausgewählte KI-Vorlagen lassen sich in einer einklappbaren Leiste anordnen und bleiben im Katalog sichtbar.",
           "Ein zweites Tippen schließt das Menü für den Veranstaltungsmodus nicht mehr sofort.",
           "Fotocollagen warten vor dem Rendern auf alle Ebenen der KI-Hintergrundentfernung.",
           "Dzen Tech HUB zeigt den Installationsfortschritt an, kann MixUp nach dem Update neu starten und prüft nach einem Abbruch, ob eine Wiederherstellung möglich ist."
         ],
         "es-ES": [
+          "¡Importante! Si usas MixUp 2.0.0.43 o una versión anterior, descarga el instalador (Setup.exe) y realiza una instalación completa.",
           "Ordena las plantillas de IA seleccionadas en una barra plegable. Siguen visibles en el catálogo.",
           "Un segundo toque ya no cierra de inmediato el menú del modo de evento.",
           "Los collages esperan a que se carguen todas las capas con eliminación de fondo por IA antes de renderizarse.",
           "Dzen Tech HUB muestra el progreso de la instalación, permite reiniciar MixUp tras actualizarlo y comprueba si se puede restaurar una instalación interrumpida."
         ],
         "fr-FR": [
+          "Important ! Si vous utilisez MixUp 2.0.0.43 ou une version antérieure, téléchargez le programme d’installation (Setup.exe) et effectuez une installation complète.",
           "Réorganisez les modèles IA sélectionnés dans un bandeau repliable. Ils restent visibles dans le catalogue.",
           "Un second appui ne ferme plus immédiatement le menu du mode événement.",
           "Le rendu des collages attend le chargement de tous les calques avec suppression de l’arrière-plan par IA.",
           "Dzen Tech HUB affiche la progression de l’installation, peut relancer MixUp après la mise à jour et vérifie si une restauration est possible en cas d’interruption."
         ],
         "it-IT": [
+          "Importante! Se usi MixUp 2.0.0.43 o una versione precedente, scarica il programma di installazione (Setup.exe) ed esegui un’installazione completa.",
           "Riordina i modelli IA selezionati in una barra comprimibile. Restano visibili nel catalogo.",
           "Un secondo tocco non chiude più subito il menu della modalità evento.",
           "Il rendering dei collage attende il caricamento di tutti i livelli con rimozione dello sfondo tramite IA.",
           "Dzen Tech HUB mostra l’avanzamento dell’installazione, può riavviare MixUp dopo l’aggiornamento e verifica se è possibile il ripristino in caso di interruzione."
         ],
         "pt-BR": [
+          "Importante! Se você usa o MixUp 2.0.0.43 ou uma versão anterior, baixe o instalador (Setup.exe) e faça uma instalação completa.",
           "Reordene os modelos de IA selecionados em uma barra recolhível. Eles continuam visíveis no catálogo.",
           "Um segundo toque não fecha mais o menu do modo de evento imediatamente.",
           "A renderização das colagens aguarda todas as camadas com remoção de fundo por IA.",
           "O Dzen Tech HUB mostra o progresso da instalação, pode reiniciar o MixUp após a atualização e verifica se é possível restaurar uma instalação interrompida."
         ],
         "pt-PT": [
+          "Importante! Se utiliza o MixUp 2.0.0.43 ou uma versão anterior, descarregue o instalador (Setup.exe) e faça uma instalação completa.",
           "Reordene os modelos de IA selecionados numa barra que pode recolher. Continuam visíveis no catálogo.",
           "Um segundo toque já não fecha de imediato o menu do modo de evento.",
           "A renderização das colagens aguarda o carregamento de todas as camadas com remoção de fundo por IA.",
