@@ -1,23 +1,23 @@
 {
   "app": "MixUp",
-  "version": "2.0.0.46",
+  "version": "2.0.0.47",
   "beta": false,
   "packages": [
     {
       "name": "additional",
       "file": "additional.upload",
-      "size": 10759651,
-      "sha256": "2513D06D5816B207C271FAFF6C20DBCD235F30E772ACE4C68291B2E47A4E4F34",
+      "size": 10842280,
+      "sha256": "A03193FE3EEA08DD3BBDFB7E73E02B0658C8470364836C43FA3B66A55002602D",
       "urls": [
         {
           "server": "dropbox",
           "name": "Dropbox",
-          "url": "https://www.dropbox.com/scl/fi/6vr4uqqavep2kfjfu44rd/additional.upload?rlkey=fr9cxqbo18rffrbyjrn85acta&dl=1"
+          "url": "https://www.dropbox.com/scl/fi/9uuc85xdm8zv4o63zmr0r/additional.upload?rlkey=hmr13n6jqipbqqkat856qcq6t&dl=1"
         },
         {
           "server": "yandex",
           "name": "Yandex Disk",
-          "url": "https://getfile.dokpub.com/yandex/get/https://yadi.sk/d/1f40lc8j63-YGg"
+          "url": "https://getfile.dokpub.com/yandex/get/https://yadi.sk/d/EToPVRktvDpCiw"
         }
       ]
     },
@@ -30,12 +30,12 @@
         {
           "server": "dropbox",
           "name": "Dropbox",
-          "url": "https://www.dropbox.com/scl/fi/48lahp1jaxxrys0p38xtl/aModels.upload?rlkey=1h4ble2m5nhy40z588j87c4fp&dl=1"
+          "url": "https://www.dropbox.com/scl/fi/hwrfwt0hfivzto07o0zjv/aModels.upload?rlkey=qqmqyx035yk0nu46um5tqcytp&dl=1"
         },
         {
           "server": "yandex",
           "name": "Yandex Disk",
-          "url": "https://getfile.dokpub.com/yandex/get/https://yadi.sk/d/tpspQu5ZAiih1A"
+          "url": "https://getfile.dokpub.com/yandex/get/https://yadi.sk/d/IlEgcfdTHNSvQA"
         }
       ]
     },
@@ -48,48 +48,48 @@
         {
           "server": "dropbox",
           "name": "Dropbox",
-          "url": "https://www.dropbox.com/scl/fi/g3i4ypi67q4bk9jl8qer9/libs.upload?rlkey=ej78mbdkgtm6ql2zzwdu1ugo8&dl=1"
+          "url": "https://www.dropbox.com/scl/fi/vigxm1imdofvj8yqaq1ff/libs.upload?rlkey=i2c4coz66aweggd2fjazyhibh&dl=1"
         },
         {
           "server": "yandex",
           "name": "Yandex Disk",
-          "url": "https://getfile.dokpub.com/yandex/get/https://yadi.sk/d/eeSYxD_RVl2e7g"
+          "url": "https://getfile.dokpub.com/yandex/get/https://yadi.sk/d/uecZSEkC9t4VXg"
         }
       ]
     },
     {
       "name": "Localization",
       "file": "Localization.upload",
-      "size": 890385,
-      "sha256": "C1D63A7A390A26D39AB10CBA3228D05E72C0C5EBF2BCC4E1A2A76FC3D18E813E",
+      "size": 894824,
+      "sha256": "721CDE2A053566668274DC331F7D83CE1423B52FBEE6A638B74F9D869C9917B6",
       "urls": [
         {
           "server": "dropbox",
           "name": "Dropbox",
-          "url": "https://www.dropbox.com/scl/fi/btouw95qx0njv5nyrjrxq/Localization.upload?rlkey=szzf3on18xdzduhn71e7bnod3&dl=1"
+          "url": "https://www.dropbox.com/scl/fi/yos3bn812ozs3gvl7ji1n/Localization.upload?rlkey=x1rb0xpbirk5zult6po1z2w2m&dl=1"
         },
         {
           "server": "yandex",
           "name": "Yandex Disk",
-          "url": "https://getfile.dokpub.com/yandex/get/https://yadi.sk/d/M31mVykiaZpYiQ"
+          "url": "https://getfile.dokpub.com/yandex/get/https://yadi.sk/d/HAqyw-xK_JkISA"
         }
       ]
     },
     {
       "name": "main",
       "file": "main.upload",
-      "size": 27586458,
-      "sha256": "289D278D6686CAE1A94E7C62814AD154363EB277B1E367312E7B029EA9E05F67",
+      "size": 27578114,
+      "sha256": "895E8F4FA6C2AC90387D4200EE38617D8B3577A1664032BD2A7FE5B550F1463D",
       "urls": [
         {
           "server": "dropbox",
           "name": "Dropbox",
-          "url": "https://www.dropbox.com/scl/fi/uu6mo8j87gj5nfeiu9xv5/main.upload?rlkey=pc3ra9enwds1g194x3fucegwt&dl=1"
+          "url": "https://www.dropbox.com/scl/fi/zr8ic6n2afrdfzty5kajk/main.upload?rlkey=3ewekfyel4nee9ck6ikw5imrx&dl=1"
         },
         {
           "server": "yandex",
           "name": "Yandex Disk",
-          "url": "https://getfile.dokpub.com/yandex/get/https://yadi.sk/d/-boocQp4dIMQNA"
+          "url": "https://getfile.dokpub.com/yandex/get/https://yadi.sk/d/B028YZUYq_J2Qg"
         }
       ]
     },
@@ -102,12 +102,12 @@
         {
           "server": "dropbox",
           "name": "Dropbox",
-          "url": "https://www.dropbox.com/scl/fi/64i5frhgn5kt38szu0zcw/UI.upload?rlkey=3x1q0ksz8y9bml5l430qztx9b&dl=1"
+          "url": "https://www.dropbox.com/scl/fi/6fa58vi3rax2uou9uarf3/UI.upload?rlkey=tncv6f4z5oycjbpfqbqr8wrxl&dl=1"
         },
         {
           "server": "yandex",
           "name": "Yandex Disk",
-          "url": "https://getfile.dokpub.com/yandex/get/https://yadi.sk/d/M1mku-W3FTBo3w"
+          "url": "https://getfile.dokpub.com/yandex/get/https://yadi.sk/d/oevbzD4WEp4GMQ"
         }
       ]
     }
@@ -158,19 +158,19 @@
     {
       "path": "data/System/Hub/migration-v1.cat",
       "size": 12579,
-      "sha256": "2FF8DFD4AB46102F54E1A64554F25DC7BB81C7396D57FF8B1BBE8B54B0C070FE",
+      "sha256": "0C5A4D62F4AD08A54909F93290AD0893A2391CA70F3CDB53DE191F5D55A2D278",
       "package": "additional"
     },
     {
       "path": "data/System/Hub/migration-v1.json",
       "size": 123427,
-      "sha256": "7A0DFA029C721F0B26F9A935A2C3BD294C873B87E03BBF350D7B0C16D3A913BC",
+      "sha256": "496178B3C900475996C84BA54FE011356F7EBF1471FD325303FB3FFE344412F5",
       "package": "additional"
     },
     {
       "path": "data/System/Hub/MixUpManager.Desktop.exe",
-      "size": 19076568,
-      "sha256": "41D12F9781CEFD922B693189318A1F16644B5A978CB71FDB0EAC1B82D5689617",
+      "size": 19320792,
+      "sha256": "9F2FDB2AEFE317630A30914F5D8F81EBA63D1B06BD725D70BF9AC037232D9ACA",
       "package": "additional"
     },
     {
@@ -217,8 +217,8 @@
     },
     {
       "path": "data/System/Localization/de-DE/Localization.xml",
-      "size": 203637,
-      "sha256": "DA65043176B72154027657310B74B90A1422E8D5E01A26CFD73A2BC3B92CB913",
+      "size": 205952,
+      "sha256": "053433AEBE57E88FD8B558A636F3170DAD982598AAD964EC8A430F6FC13EF9B7",
       "package": "Localization"
     },
     {
@@ -247,8 +247,8 @@
     },
     {
       "path": "data/System/Localization/es-ES/Localization.xml",
-      "size": 204847,
-      "sha256": "65280BDD25D12AC154EA24DFCCF74C74C93CCB46D53A277E1B2EA146C2EB2B5D",
+      "size": 207028,
+      "sha256": "D9B7853798D04E4FFDF73D15421B6CBB87BE3F487A2B98230A32850C406772D6",
       "package": "Localization"
     },
     {
@@ -265,8 +265,8 @@
     },
     {
       "path": "data/System/Localization/fr-FR/Localization.xml",
-      "size": 208068,
-      "sha256": "7ABCD84217B23D1021D4039BBDCB367B04577B4AB92DE0717D1E18ECA98C6ABB",
+      "size": 210319,
+      "sha256": "43264553E5AC4916493BA6D7B6C0A2E4FE86E410240CFC5AF577389459F403FB",
       "package": "Localization"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "path": "data/System/Localization/it-IT/Localization.xml",
-      "size": 202531,
-      "sha256": "A78D697DEE73B7AFB793447B9DF82B026E3FF8963309A39A6D4D29DB4852C65C",
+      "size": 204665,
+      "sha256": "B8A7204736368EDF11A9F8545B155F6A4C0FFA198E8AF9DA76B306E91339B2A1",
       "package": "Localization"
     },
     {
@@ -313,8 +313,8 @@
     },
     {
       "path": "data/System/Localization/pt-BR/Localization.xml",
-      "size": 201477,
-      "sha256": "FFFF3A0BF7AC2590F477B48391CCCE9C8BCFDF00A5706305938FD1D54312ECC2",
+      "size": 203638,
+      "sha256": "F08C5426E350D215FE364B6593C8FBBF9FBE2F9AEA9511EABE9EAE3CD744C70A",
       "package": "Localization"
     },
     {
@@ -331,8 +331,8 @@
     },
     {
       "path": "data/System/Localization/pt-PT/Localization.xml",
-      "size": 204975,
-      "sha256": "A83027E0CD8846ED25979EEB652187026000684B8C5EFB485958D3A1CDE0FF76",
+      "size": 207161,
+      "sha256": "3B98646AEFAFFEB9B549E2D29CF67636AAD0F02DB4D86F0B458C267933590A12",
       "package": "Localization"
     },
     {
@@ -349,14 +349,14 @@
     },
     {
       "path": "data/System/Localization/ru-RU/Localization.xml",
-      "size": 252201,
-      "sha256": "C0A3EC9478E831E64F0FB4F88DBD8E0B0341E6017BB59647308E452633778FF9",
+      "size": 255072,
+      "sha256": "C2D47A959C9363017CADDA4B5B5D7645FB3ADF7BB6655C57AE47D5BAE66A1009",
       "package": "Localization"
     },
     {
       "path": "data/System/MixUpPrinterSettings.exe",
       "size": 1690584,
-      "sha256": "8DC539448FE28F611863DBEB0257A68CA59F20345A7BDFCB795F8DB6133906F8",
+      "sha256": "256057D3F57FC72D9041849B057438C219F64FD782D99E4EB348084463DC5D32",
       "package": "additional"
     },
     {
@@ -2438,25 +2438,25 @@
     {
       "path": "License Manager.exe",
       "size": 2094128,
-      "sha256": "95A23DA509044E1C44D2AC66765002E7266FF8FAEB53A866D320E782E7D26E7E",
+      "sha256": "A6D355B62C52B02132C8143CA41198108331C6486542B8531624203C43D70BF9",
       "package": "main"
     },
     {
       "path": "MixUp.exe",
-      "size": 39787992,
-      "sha256": "B6B7F011E4887D93C5B3DD2CB521D419637850BCF32DE1BFEFFE54092715FAC6",
+      "size": 39777240,
+      "sha256": "13E54E7BD84A2C0F3106186E75E567EC0E6BC3917D606B574B99D527D4BDC6D9",
       "package": "main"
     },
     {
       "path": "MixUpMediaWorker.exe",
       "size": 22483416,
-      "sha256": "CE8AAE4CFB0DAB1F84B7280B8C2E7263790A30964BC85F5EF139CBE8C5ACB9A9",
+      "sha256": "6BDD016F31932C9BB826844EFE56A1F7BA6FDCDDF5CF7CFE385280388517D4AC",
       "package": "main"
     },
     {
       "path": "MixUpWatchdog.exe",
       "size": 611800,
-      "sha256": "319721A5E8DC7FAC1A89D57281CFCB366246BA6A83C298A61C5DFB017864798D",
+      "sha256": "248AC0597D92A1F7FA74D2E1E54BA43ABD1EFCC19AE451791CC36DCB9FBBB438",
       "package": "main"
     },
     {
@@ -2485,31 +2485,31 @@
     },
     {
       "path": "ugyzuwam.dll",
-      "size": 4576528,
-      "sha256": "40C2204CB81DD2C2E511E6978308CC28A92AF45AF46DAF38FEDCB23AB727FD8F",
+      "size": 4577552,
+      "sha256": "D46BA349226CADCD1444AB841C446228D74B06FD650D22331DB9FDD862EED81B",
       "package": "main"
     },
     {
       "path": "ugyzuwam.x64",
       "size": 158480,
-      "sha256": "891327C73D36EA74C7033BA03931E52A4756850EE8956B862B607955A2D2EC23",
+      "sha256": "1A7941C17D018DBE571C54ACDF9A35B558DFCE8E7BA442578E3F74BDAE56D5B0",
       "package": "main"
     }
   ],
   "setup": {
-    "file": "MixUp 2.0.0.46 Setup.exe",
+    "file": "MixUp 2.0.0.47 Setup.exe",
     "urls": [
       {
         "server": "dropbox",
         "name": "Dropbox",
-        "url": "https://www.dropbox.com/scl/fi/c6z0150xqt1m7mmoljitc/MixUp-2.0.0.46-Setup.exe?rlkey=rz4e9hsc8gk736lr8apcadxn7&dl=1",
-        "file": "MixUp 2.0.0.46 Setup.exe"
+        "url": "https://www.dropbox.com/scl/fi/uvvreb05ocyratx6utfrm/MixUp-2.0.0.47-Setup.exe?rlkey=b33crvbd8jgpmhvsr4jsvs7bl&dl=1",
+        "file": "MixUp 2.0.0.47 Setup.exe"
       },
       {
         "server": "yandex",
         "name": "Yandex Disk",
-        "url": "https://yadi.sk/d/cK8_72ImTE5vkw",
-        "file": "MixUp 2.0.0.46 Setup.exe"
+        "url": "https://yadi.sk/d/MngEkCev1fVsaA",
+        "file": "MixUp 2.0.0.47 Setup.exe"
       }
     ]
   },

@@ -1,6 +1,6 @@
-<LATEST_RELEASE>2.0.0.46</LATEST_RELEASE>
+<LATEST_RELEASE>2.0.0.47</LATEST_RELEASE>
 <RELEASE_LINK>https://www.dzentech.store/download/</RELEASE_LINK>
 <MANIFEST>https://raw.githubusercontent.com/dzentech/appUpdate/main/manifest.json</MANIFEST>
 <Log>
-Fixed repeated activation dialogs when opening projects and previews in Demo mode.
+AI template selection, photo rendering and updates through Dzen Tech HUB.
 </Log>
