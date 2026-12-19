@@ -4,6 +4,52 @@
   "defaultLocale": "en-US",
   "releases": [
     {
+      "version": "2.0.0.45",
+      "changes": {
+        "en-US": [
+          "Arrange selected AI templates by dragging them in the top row. The booth remembers the order for each project.",
+          "Fixed project covers changing when the booth reopened, missing photo backgrounds and a black screen after capture.",
+          "Dzen Tech HUB now explains what is blocking a file check after an interrupted update."
+        ],
+        "ru-RU": [
+          "Выбранные ИИ-шаблоны можно перетаскивать в верхней ленте. В фотобудке сохраняется порядок для каждого проекта.",
+          "Исправили подмену обложек проектов при повторном входе в будку, пропадающий фон фотошаблона и чёрный экран после съёмки.",
+          "Dzen Tech HUB теперь объясняет, что мешает проверить файлы после прерванного обновления."
+        ],
+        "de-DE": [
+          "Ziehen Sie ausgewählte KI-Vorlagen in der oberen Leiste an die gewünschte Stelle. Die Fotobox speichert die Reihenfolge pro Projekt.",
+          "Fehler bei Projektbildern nach erneutem Öffnen der Fotobox, fehlende Fotohintergründe und ein schwarzer Bildschirm nach der Aufnahme wurden behoben.",
+          "Dzen Tech HUB erklärt, was die Dateiprüfung nach einem abgebrochenen Update blockiert."
+        ],
+        "es-ES": [
+          "Arrastra las plantillas de IA seleccionadas en la fila superior. La cabina guarda el orden de cada proyecto.",
+          "Se corrigieron los cambios de portada al volver a la cabina, la desaparición de fondos y la pantalla negra tras la captura.",
+          "Dzen Tech HUB explica qué impide verificar los archivos tras una actualización interrumpida."
+        ],
+        "fr-FR": [
+          "Faites glisser les modèles IA sélectionnés dans la barre du haut. La borne conserve leur ordre pour chaque projet.",
+          "Correction des couvertures remplacées à la réouverture de la borne, des arrière-plans manquants et de l’écran noir après la prise de vue.",
+          "Dzen Tech HUB explique ce qui bloque la vérification des fichiers après une mise à jour interrompue."
+        ],
+        "it-IT": [
+          "Trascina i modelli IA selezionati nella barra superiore. La cabina salva l’ordine per ogni progetto.",
+          "Corretti il cambio di copertina alla riapertura della cabina, gli sfondi mancanti e lo schermo nero dopo lo scatto.",
+          "Dzen Tech HUB spiega cosa impedisce la verifica dei file dopo un aggiornamento interrotto."
+        ],
+        "pt-BR": [
+          "Arraste os modelos de IA selecionados na barra superior. A cabine salva a ordem de cada projeto.",
+          "Corrigimos a troca de capas ao reabrir a cabine, o desaparecimento de fundos e a tela preta após a captura.",
+          "O Dzen Tech HUB explica o que impede a verificação de arquivos após uma atualização interrompida."
+        ],
+        "pt-PT": [
+          "Arraste os modelos de IA selecionados na barra superior. A cabine guarda a ordem de cada projeto.",
+          "Corrigimos a troca de capas ao reabrir a cabine, o desaparecimento de fundos e o ecrã preto após a captura.",
+          "O Dzen Tech HUB explica o que impede a verificação de ficheiros após uma atualização interrompida."
+        ]
+      },
+      "releasedAt": "2026-12-19T07:25:39+00:00"
+    },
+    {
       "version": "2.0.0.44",
       "changes": {
         "en-US": [
