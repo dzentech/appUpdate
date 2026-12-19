@@ -1,6 +1,6 @@
-<LATEST_RELEASE>2.0.0.45</LATEST_RELEASE>
+<LATEST_RELEASE>2.0.0.46</LATEST_RELEASE>
 <RELEASE_LINK>https://www.dzentech.store/download/</RELEASE_LINK>
 <MANIFEST>https://raw.githubusercontent.com/dzentech/appUpdate/main/manifest.json</MANIFEST>
 <Log>
-AI template ordering, project preview fixes and more detailed HUB diagnostics.
+Fixed repeated activation dialogs when opening projects and previews in Demo mode.
 </Log>

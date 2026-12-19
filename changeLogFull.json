@@ -4,6 +4,36 @@
   "defaultLocale": "en-US",
   "releases": [
     {
+      "version": "2.0.0.46",
+      "changes": {
+        "en-US": [
+          "Fixed the activation window repeatedly opening when loading project previews in Demo mode."
+        ],
+        "ru-RU": [
+          "Исправили повторное появление окна активации при загрузке превью проектов в деморежиме."
+        ],
+        "de-DE": [
+          "Das Aktivierungsfenster öffnet sich beim Laden der Projektvorschau im Demomodus nicht mehr wiederholt."
+        ],
+        "es-ES": [
+          "Se corrigió la apertura repetida de la ventana de activación al cargar vistas previas de proyectos en modo demo."
+        ],
+        "fr-FR": [
+          "La fenêtre d’activation ne se rouvre plus à chaque chargement d’un aperçu de projet en mode démo."
+        ],
+        "it-IT": [
+          "La finestra di attivazione non si riapre più durante il caricamento delle anteprime dei progetti in modalità demo."
+        ],
+        "pt-BR": [
+          "Corrigimos a abertura repetida da janela de ativação ao carregar prévias de projetos no modo de demonstração."
+        ],
+        "pt-PT": [
+          "Corrigimos a abertura repetida da janela de ativação ao carregar pré-visualizações de projetos no modo de demonstração."
+        ]
+      },
+      "releasedAt": "2026-12-19T10:33:57+00:00"
+    },
+    {
       "version": "2.0.0.45",
       "changes": {
         "en-US": [
