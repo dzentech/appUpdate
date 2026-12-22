@@ -1,6 +1,6 @@
-<LATEST_RELEASE>2.0.0.47</LATEST_RELEASE>
+<LATEST_RELEASE>2.0.0.48</LATEST_RELEASE>
 <RELEASE_LINK>https://www.dzentech.store/download/</RELEASE_LINK>
 <MANIFEST>https://raw.githubusercontent.com/dzentech/appUpdate/main/manifest.json</MANIFEST>
 <Log>
-AI template selection, photo rendering and updates through Dzen Tech HUB.
+Glambot scene editing, AI retry cost confirmation, photo orientation and touch input improvements.
 </Log>

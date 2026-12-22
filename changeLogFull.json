@@ -4,6 +4,60 @@
   "defaultLocale": "en-US",
   "releases": [
     {
+      "version": "2.0.0.48",
+      "changes": {
+        "en-US": [
+          "Important! If you use MixUp 2.0.0.43 or earlier, download the installer (Setup.exe) and perform a full installation.",
+          "Edit Glambot scenes and assign several slots at once.",
+          "Render saved AI results again or review the price before a new generation.",
+          "Improved camera rotation, touchscreen input and shared HUB setup."
+        ],
+        "ru-RU": [
+          "Важно! Если у вас MixUp 2.0.0.43 или более ранняя версия, скачайте установщик (Setup.exe) и выполните полную установку.",
+          "Редактируйте сцены Гламбота и назначайте сразу несколько слотов.",
+          "Повторно рендерите сохранённые результаты ИИ или проверьте стоимость перед новой генерацией.",
+          "Улучшены поворот снимков, обработка касаний и установка общего HUB."
+        ],
+        "de-DE": [
+          "Wichtig! Wenn Sie MixUp 2.0.0.43 oder eine ältere Version verwenden, laden Sie das Installationsprogramm (Setup.exe) herunter und führen Sie eine vollständige Installation durch.",
+          "Glambot-Szenen bearbeiten und mehrere Plätze gleichzeitig zuweisen.",
+          "Gespeicherte KI-Ergebnisse erneut rendern oder vor einer neuen Generierung die Kosten prüfen.",
+          "Bildausrichtung, Touch-Eingabe und Installation des gemeinsamen HUB verbessert."
+        ],
+        "es-ES": [
+          "¡Importante! Si usas MixUp 2.0.0.43 o una versión anterior, descarga el instalador (Setup.exe) y realiza una instalación completa.",
+          "Edita escenas de Glambot y asigna varias posiciones a la vez.",
+          "Vuelve a renderizar resultados de IA guardados o consulta el coste antes de generar otro resultado.",
+          "Mejoras en la orientación de fotos, la entrada táctil y la instalación del HUB compartido."
+        ],
+        "fr-FR": [
+          "Important ! Si vous utilisez MixUp 2.0.0.43 ou une version antérieure, téléchargez le programme d’installation (Setup.exe) et effectuez une installation complète.",
+          "Modifiez les scènes Glambot et attribuez plusieurs emplacements à la fois.",
+          "Relancez le rendu des résultats IA enregistrés ou vérifiez le coût avant une nouvelle génération.",
+          "Amélioration de l’orientation des photos, des commandes tactiles et de l’installation du HUB partagé."
+        ],
+        "it-IT": [
+          "Importante! Se usi MixUp 2.0.0.43 o una versione precedente, scarica il programma di installazione (Setup.exe) ed esegui un’installazione completa.",
+          "Modifica le scene Glambot e assegna più posizioni insieme.",
+          "Ripeti il rendering dei risultati IA salvati o verifica il costo prima di una nuova generazione.",
+          "Migliorati l’orientamento delle foto, i comandi touch e l’installazione dell’HUB condiviso."
+        ],
+        "pt-BR": [
+          "Importante! Se você usa o MixUp 2.0.0.43 ou uma versão anterior, baixe o instalador (Setup.exe) e faça uma instalação completa.",
+          "Edite cenas do Glambot e atribua várias posições de uma vez.",
+          "Renderize novamente os resultados de IA salvos ou confira o custo antes de gerar outro resultado.",
+          "Melhorias na orientação das fotos, nos comandos por toque e na instalação do HUB compartilhado."
+        ],
+        "pt-PT": [
+          "Importante! Se utiliza o MixUp 2.0.0.43 ou uma versão anterior, descarregue o instalador (Setup.exe) e faça uma instalação completa.",
+          "Edite cenas do Glambot e atribua várias posições em simultâneo.",
+          "Volte a renderizar os resultados de IA guardados ou consulte o custo antes de gerar outro resultado.",
+          "Melhorias na orientação das fotografias, nos comandos táteis e na instalação do HUB partilhado."
+        ]
+      },
+      "releasedAt": "2026-12-22T08:38:23+00:00"
+    },
+    {
       "version": "2.0.0.47",
       "changes": {
         "en-US": [
